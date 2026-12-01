@@ -34,7 +34,6 @@ jobs:
       GH_TOKEN: ${{ secrets.GH_TOKEN }}
     steps:
       - name: Dispatch enterprise-packages build
-        id: dispatch
         env:
           FOUNDATIONAL_REF: ${{ inputs.foundational_ref || (github.event_name == 'push' && 'base-2025' || github.sha) }}
           ENTERPRISE_REF: ${{ inputs.enterprise_ref || 'base-2025' }}
@@ -70,21 +69,4 @@ jobs:
             exit 1
           fi
 
-          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
-          echo "Build run: https://github.com/habitat-sh/enterprise-packages/actions/runs/$run_id" >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Wait for enterprise-packages build
-        run: |
-          run_id="${{ steps.dispatch.outputs.run_id }}"
-          gh run watch "$run_id" --repo habitat-sh/enterprise-packages || true
-          conclusion="$(gh run view "$run_id" --repo habitat-sh/enterprise-packages --json conclusion --jq .conclusion)"
-          case "$conclusion" in
-            success) ;;
-            cancelled)
-              if [ "${{ github.event_name }}" != "push" ]; then
-                echo "::error::Enterprise build $run_id was cancelled"
-                exit 1
-              fi
-              echo "::notice::Enterprise build $run_id was cancelled, likely superseded by a newer merge."
-              ;;            *) echo "::error::Enterprise build $run_id concluded with '$conclusion'"; exit 1 ;;
-          esac
+          echo "Watch the enterprise build: https://github.com/habitat-sh/enterprise-packages/actions/runs/$run_id" | tee -a "$GITHUB_STEP_SUMMARY"
