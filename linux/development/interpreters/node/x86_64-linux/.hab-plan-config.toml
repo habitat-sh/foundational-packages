@@ -1,5 +1,5 @@
 [rules]
-license-not-found = {level = "off", source-shasum = "001773d9bd53fbd27a25efd42aa6a9693ebfe500998ca9bec635e9b6ee79bc91"}
-missing-license = {level = "off", source-shasum = "001773d9bd53fbd27a25efd42aa6a9693ebfe500998ca9bec635e9b6ee79bc91"}
+license-not-found = {level = "off", source-shasum = "4690edccae352134bbe31d844b37898f2a28b2c3d67901d0112fb6c4996d556a"}
+missing-license = {level = "off", source-shasum = "4690edccae352134bbe31d844b37898f2a28b2c3d67901d0112fb6c4996d556a"}
 unused-runpath-entry = {level = "off"}
 env-script-interpreter-not-found = {level = "off"}
