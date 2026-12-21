@@ -1,12 +1,12 @@
 pkg_name=node
 pkg_origin=core
-pkg_version="24.22.1"
+pkg_version="24.24.0"
 pkg_description="Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine."
 pkg_upstream_url=https://nodejs.org/
 pkg_license=('MIT')
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_source="https://nodejs.org/dist/v${pkg_version}/node-v${pkg_version}.tar.gz"
-pkg_shasum="001773d9bd53fbd27a25efd42aa6a9693ebfe500998ca9bec635e9b6ee79bc91"
+pkg_shasum="df65a3fd8b2fb1a1b17f6d5dcc20c17345f702794784f41f1ca531273c893180"
 pkg_deps=(
 	core/glibc
 	core/gcc-libs
