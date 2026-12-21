@@ -1,6 +1,6 @@
 pkg_name=python
 pkg_distname=Python
-pkg_version="3.14.8"
+pkg_version="3.14.11"
 pkg_origin=core
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_license=('Python-2.0.1')
@@ -9,7 +9,7 @@ pkg_description="Python is a programming language that lets you work quickly \
 pkg_upstream_url="https://www.python.org"
 pkg_dirname="${pkg_distname}-${pkg_version}"
 pkg_source="https://www.python.org/ftp/python/${pkg_version}/${pkg_dirname}.tgz"
-pkg_shasum="a65b20a728f169f4e66ae143f40b1bd3d33c38d770251663f627c9767b79b210"
+pkg_shasum="f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
 
 pkg_bin_dirs=(bin)
 pkg_lib_dirs=(lib)
