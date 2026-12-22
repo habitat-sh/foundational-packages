@@ -4,7 +4,7 @@
 env-script-interpreter-not-found = {ignored_files = ["lib/*"]}
 # These scripts are only used for tests and can be ignored
 host-script-interpreter = {ignored_files = ["lib/python*/test/*"]}
-missing-license = {level = "off", source-shasum = "a65b20a728f169f4e66ae143f40b1bd3d33c38d770251663f627c9767b79b210"}
+missing-license = {level = "off", source-shasum = "9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192"}
 unused-runpath-entry = {level = "off"}
 missing-runpath-entry-dependency = {level = "off"}
 library-dependency-not-found = {level = "off"}
